@@ -34,10 +34,10 @@ You only need to run this command once. When a different YubiKey with the same s
 
 Or, you can also directly encrypt the database/caller profiles during configuration:
 ```sh
-$ git-credential-keepassxc configure --encryption "challenge-response"
-$ git-credential-keepassxc caller add --encryption "challenge-response" --uid $(id -u) --gid $(id -g) /usr/bin/git
-# you can also leave --encryption empty here, since there has already been an existing encryption profile
-$ git-credential-keepassxc caller add --encryption "" --uid $(id -u) --gid $(id -g) /usr/lib/git-core/git-remote-http
+$ git-credential-keepassxc configure --encrypt "challenge-response"
+$ git-credential-keepassxc caller add --encrypt "challenge-response" --uid $(id -u) --gid $(id -g) /usr/bin/git
+# you can also leave --encrypt empty here, since there has already been an existing encryption profile
+$ git-credential-keepassxc caller add --encrypt "" --uid $(id -u) --gid $(id -g) /usr/lib/git-core/git-remote-http
 ```
 
 ### Decryption
@@ -76,9 +76,9 @@ For example, we'd like to configure two encrypted database profiles using a diff
 
 ```sh
 # Plug in the first YubiKey
-$ git-credential-keepassxc -vv configure --encrypt challenge-response
+$ git-credential-keepassxc -vv configure --encrypt "challenge-response"
 # Now remove the first YubiKey and plug in the second one
-$ git-credential-keepassxc -vv configure --encrypt challenge-response
+$ git-credential-keepassxc -vv configure --encrypt "challenge-response"
 ```
 
 **Note**: Avoid adding encrypted caller profiles when using this method. Since all caller profiles must be decrypted when using to verify the calling program, they must also be encrypted using the same master key. Hence you may end up with a YubiKey that can decrypt one or more databases but not the callers, rendering it unusable.
