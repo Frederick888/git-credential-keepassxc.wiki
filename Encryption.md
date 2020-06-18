@@ -1,6 +1,6 @@
 # Introduction
 
-`git-credential-keepassxc` allows encryption the database and caller profiles stored in the configuration file. Currently [YubiKey HMAC-SHA1 challenge-response](https://www.yubico.com/products/services-software/personalization-tools/challenge-response/) is the only supported method.
+`git-credential-keepassxc` allows encrypting the database and caller profiles stored in the configuration file. Currently [YubiKey HMAC-SHA1 challenge-response](https://www.yubico.com/products/services-software/personalization-tools/challenge-response/) is the only supported method.
 
 # How it works
 
