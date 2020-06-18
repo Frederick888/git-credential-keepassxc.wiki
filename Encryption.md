@@ -60,8 +60,8 @@ $ git-credential-keepassxc -vv encrypt challenge-response
 $ git-credential-keepassxc -vv encrypt challenge-response
 # You will be asked to confirm that the primary YubiKey is plugged in first
 # Then after extracting the master key, git-credential-keepassxc will ask you to plug in the secondary one to continue
+```
 
 ### Decryption
 
 You can fully decrypt the configuration file using any of the configured YubiKeys.
-```
