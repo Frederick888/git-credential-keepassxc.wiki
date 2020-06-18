@@ -45,3 +45,23 @@ $ git-credential-keepassxc caller add --encryption "" --uid $(id -u) --gid $(id 
 ```sh
 $ git-credential-keepassxc decrypt
 ```
+
+## Multiple YubiKeys with different secrets (but the same master key)
+
+Since database/caller profiles are encrypted using a master key (rather than the response directly), secondary YubiKeys with different secrets can be added to the configuration as long as the master key can be extracted from an existing encryption profile first.
+
+### Encryption
+
+For example, after configuring all the databases and callers,
+```sh
+# Plug in your primary YubiKey
+$ git-credential-keepassxc -vv encrypt challenge-response
+# Keep your primary Yubikey plugged in, now configure the secondary YubiKey
+$ git-credential-keepassxc -vv encrypt challenge-response
+# You will be asked to confirm that the primary YubiKey is plugged in first
+# Then after extracting the master key, git-credential-keepassxc will ask you to plug in the secondary one to continue
+
+### Decryption
+
+You can fully decrypt the configuration file using any of the configured YubiKeys.
+```
