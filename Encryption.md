@@ -64,7 +64,7 @@ $ git-credential-keepassxc -vv encrypt challenge-response
 
 ### Decryption
 
-You can fully decrypt the configuration file using any of the configured YubiKeys.
+You can fully decrypt the configuration file using any of the YubiKeys.
 
 ## Multiple YubiKeys with different secrets (and different master keys)
 
@@ -81,7 +81,7 @@ $ git-credential-keepassxc -vv configure --encrypt "challenge-response"
 $ git-credential-keepassxc -vv configure --encrypt "challenge-response"
 ```
 
-**Note**: Avoid adding encrypted caller profiles when using this method. Since all caller profiles must be decrypted when using to verify the calling program, they must also be encrypted using the same master key. Hence you may end up with a YubiKey that can decrypt one or more databases but not the callers, rendering it unusable.
+**Note**: Avoid adding encrypted caller profiles when using this method. Since all caller profiles must be decrypted when verifying the calling program, they must also be encrypted using the same master key. Hence you may end up with a YubiKey that can decrypt one or more databases but not the callers, rendering it unusable.
 
 ### Decryption
 
