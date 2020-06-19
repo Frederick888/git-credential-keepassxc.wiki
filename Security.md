@@ -2,7 +2,7 @@ WIP
 
 # Security concerns
 
-After being associated with a database, [keepassxc-protocol](https://github.com/keepassxreboot/keepassxc-browser/blob/develop/keepassxc-protocol.md) clients use a public key onwards to authenticate itself against KeePassXC. However most of the clients, including `git-credential-keepassxc` and the compatible browsers of [keepassxc-browser](https://github.com/keepassxreboot/keepassxc-browser), store the keys in plaintext.
+After being associated with a database, [keepassxc-protocol](https://github.com/keepassxreboot/keepassxc-browser/blob/develop/keepassxc-protocol.md) clients use a public key onwards to authenticate itself against KeePassXC. However most of the clients, including `git-credential-keepassxc` and many compatible browsers of [keepassxc-browser](https://github.com/keepassxreboot/keepassxc-browser), by default store the keys in plaintext.
 
 Hence a malicious program can potentially extract the keys from the configuration file then send credential requests to KeePassXC. Although this is unlikely to happen and in which case the user has obviously got some more serious security issues to take care of in the first place, it could be particularly dangerous if a user has allowed any client to retrieve credentials without confirmation.
 
