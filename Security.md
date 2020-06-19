@@ -14,6 +14,6 @@ Note that some of the techniques mentioned here are Linux-specific.
 
 Best practice:
 
-1. Configuration file encryption
+1. Configuration file encryption and [`strict-caller`](../#optional-features) feature
 0. Disabling [dumpable](https://www.man7.org/linux/man-pages/man2/prctl.2.html)/[ptrace](https://www.man7.org/linux/man-pages/man2/ptrace.2.html) (only implemented for Linux at the time of writing, and by the way many distros nowadays enable Yama LSM by default)
 0. Kernel lockdown
