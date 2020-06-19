@@ -17,7 +17,7 @@ Note that some of the techniques mentioned here are Linux-specific.
 0. Disabling [dumpable](https://www.man7.org/linux/man-pages/man2/prctl.2.html)/[ptrace](https://www.man7.org/linux/man-pages/man2/ptrace.2.html) (only implemented for Linux at the time of writing, and by the way many distros nowadays enable Yama LSM by default)
 0. Kernel lockdown
 
-First of all the public keys in the configuration file are encrypted so that any bad actor in your system can not extract key without a physical on your token. Secondly `strict-caller` makes sure that even if a bad actor just wipes out the caller profiles from the configuration file, it's still not allowed to call `git-credential-keepassxc` directly. Finally turning off dumpable/kernel lockdown to prevent other programs from reading `git-credential-keepassxc`'s memory.
+First of all the public keys in the configuration file are encrypted so that any bad actor in your system can not extract keys without a physical on your token. Secondly `strict-caller` makes sure that even if a bad actor just wipes out the caller profiles from the configuration file, it's still not allowed to call `git-credential-keepassxc` directly. Finally turning off dumpable/kernel lockdown to prevent other programs from reading `git-credential-keepassxc`'s memory.
 
 ## Software implementation
 
