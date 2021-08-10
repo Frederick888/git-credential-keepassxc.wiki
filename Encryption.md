@@ -11,9 +11,9 @@ During decryption, `git-credential-keepassxc` first tries to locate a best-match
 ```
                                             Master Key Ciphertext  Database/Caller Ciphertext
                                                      │                        │
-                                                     🮦                       🮦
+                                                     v                        v
 Challenge (64B) => YubiKey => Response (20B) => AES Key (32B) =====> Master Key (32B) => Database/Caller Plaintext
-                                    🮧               🮧                       🮧
+                                    ^                ^                        ^
                                     │                │                        │
                                Padding (12B)     Nonce (12B)        Database/Caller Nonce (12B)
 ```
