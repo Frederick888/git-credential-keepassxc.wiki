@@ -10,7 +10,7 @@ This is also supported in `.gitconfig`:
 
 # Debug Logs
 
-Debug logging is not compiled in release builds so `-vvv` requires your to build `git-credential-keepassxc` from source first.
+Debug logging is not compiled in release builds so `-vvv` requires you to build `git-credential-keepassxc` from source first.
 
 ```sh
 $ git clone https://github.com/Frederick888/git-credential-keepassxc.git
