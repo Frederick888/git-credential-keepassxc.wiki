@@ -22,7 +22,7 @@ Challenge (64B) => YubiKey => Response (20B) => AES Key (32B) =====> Master Key 
 
 ## One or multiple YubiKeys with the same secret (and same master key)
 
-This is the **suggested** way to utilise `git-credential-keepassxc` encryption for its simplicity.
+This is the **recommended** way to utilise `git-credential-keepassxc` encryption for its simplicity.
 
 ### Encryption
 
@@ -68,7 +68,7 @@ You can fully decrypt the configuration file using any of the YubiKeys.
 
 ## Multiple YubiKeys with different secrets (and different master keys)
 
-Since partial decryption may happen in this scenario, it's usually NOT suggested to use this method.
+Since partial decryption may happen in this scenario, it's usually NOT recommended to use this method.
 
 ### Encryption
 
